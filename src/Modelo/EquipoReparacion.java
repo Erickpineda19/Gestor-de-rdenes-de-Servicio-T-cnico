@@ -135,6 +135,4 @@ public abstract class EquipoReparacion {
 
     public abstract String getTipoEquipo();
 }
-//```[cite: 1, 2, 3]
-
-//Crea esta clase, guarda (`Ctrl + S`) y dime si no te marca error para pasar a las tres subclases (`Smartphone`, `Laptop` y `ConsolaVideojuegos`).
+ 

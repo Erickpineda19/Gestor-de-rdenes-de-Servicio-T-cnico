@@ -59,6 +59,5 @@ public class GestorTaller {
         return suma;
     }
 }
-//```[cite: 1, 2, 3]
 
-//Guarda (`Ctrl + S`). Cuando ya tengas `GestorTaller` creado y sin errores, dime y pasamos al último paso: crear la ventana **`FrmTechRepair`** en el paquete de vista.
+
